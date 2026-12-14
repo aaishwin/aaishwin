@@ -10,13 +10,9 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=aaishwin&theme=github-dark&mode=dark" alt="aaishwin's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=aaishwin&theme=nightowl&hide_border=true&cache_seconds=86400" alt="aaishwin's GitHub Streak" width="49%" />
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=aaishwin&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
+
 
 </p>
 <p align="center">
