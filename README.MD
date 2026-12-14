@@ -7,10 +7,6 @@
 - 💡 <em>✏️ I am an aspiring Data Engineer, who has a great deal of experience with python, Java, Javascript, TypeScript, HTML, CSS, and GoLang. I specialize in cleaning and visualizeing data, as well as ETL Pipelines.</em>
 
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=aaishwin&theme=github-dark&mode=dark" alt="aaishwin's GitHub Stats" width="49%" />
-</p>
 
 
 
